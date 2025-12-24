@@ -1,0 +1,22 @@
+.form-control:focus {
+    box-shadow: none ;
+    outline: none ;
+    border-color: #000 ;
+}
+
+.input-group:focus-within {
+    border-color: #000 ;
+}
+
+.task-complete {
+    background-color: #94f76d ;
+}
+
+.task-complete span {
+    text-decoration: line-through;
+    opacity: 0.7;
+}
+
+.list-group-item {
+    cursor: pointer;
+}
